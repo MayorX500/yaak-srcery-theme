@@ -1,0 +1,25 @@
+{
+  "name": "@miguelrg/srcery-theme-yaak",
+  "displayName": "Srcery Theme",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A dark theme for Yaak inspired by the Srcery color scheme",
+  "author": "MayorX500",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MayorX500/yaak-srcery-theme.git"
+  },
+  "scripts": {
+    "build": "yaakcli build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@yaakapp/cli": "^0.3.1",
+    "typescript": "^5.5.2",
+    "vitest": "^3.0.5"
+  },
+  "dependencies": {
+    "@yaakapp/api": "^0.5.3"
+  }
+}
